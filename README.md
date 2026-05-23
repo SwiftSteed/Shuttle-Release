@@ -50,7 +50,13 @@ Launch Shuttle → **Settings**, enter your DeepSeek API Key ([get one here](htt
 
 ### 2. Configure Codex
 
-Edit `~/.codex/config.toml`:
+**Back up first:**
+
+```bash
+cp ~/.codex/config.toml ~/.codex/config.toml.backup
+```
+
+Edit `~/.codex/config.toml`. Set `model_provider` to `"shuttle"` and add the `[model_providers.shuttle]` section. If you already have other providers configured (e.g. `deepseek`), just leave them — they'll still work alongside Shuttle.
 
 ```toml
 model_provider = "shuttle"

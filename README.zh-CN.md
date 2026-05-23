@@ -50,7 +50,13 @@ Codex 使用 Responses API，DeepSeek 使用 Chat Completions。Shuttle 在本�
 
 ### 2. 配置 Codex
 
-编辑 `~/.codex/config.toml`：
+**先备份现有配置：**
+
+```bash
+cp ~/.codex/config.toml ~/.codex/config.toml.backup
+```
+
+编辑 `~/.codex/config.toml`，将 `model_provider` 改为 `"shuttle"`，并添加 `[model_providers.shuttle]` 部分。如果文件中已有其他 provider（如 `deepseek`），保留即可，不会影响使用。
 
 ```toml
 model_provider = "shuttle"
