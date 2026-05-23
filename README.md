@@ -79,4 +79,6 @@ Send a message in Codex. If you get a reply, it works.
 
 ## Privacy
 
-Shuttle listens only on `127.0.0.1`. Your API key never leaves your machine.
+Your API key is stored locally in `~/.shuttle/config.yaml` — a plain file on your own machine, nothing more.
+
+Shuttle listens only on `127.0.0.1`. It never connects to any server other than the API endpoint you configure. No telemetry, no phoning home. Your key never leaves your computer.

@@ -79,4 +79,6 @@ requires_openai_auth = false
 
 ## 隐私
 
-Shuttle 只监听 `127.0.0.1`，你的 API Key 不会离开本机。
+你的 API Key 存储在 `~/.shuttle/config.yaml` — 只是本机上一份普通文件，没有其他任何地方。
+
+Shuttle 只监听 `127.0.0.1`，除了你配置的 API 地址之外，不会连接任何其他服务器。无遥测，不回传。你的密钥永远不会离开你的电脑。
