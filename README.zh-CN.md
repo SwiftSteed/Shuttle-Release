@@ -18,6 +18,13 @@ Codex 使用 Responses API，DeepSeek 使用 Chat Completions。Shuttle 在本�
 
 填入 API Key，点击启动，Codex 就能用 DeepSeek。
 
+<table>
+  <tr>
+    <td><img src="screenshot-chat.png" alt="在 Codex 中通过 DeepSeek 对话" /></td>
+    <td><img src="screenshot-tools.png" alt="在 Codex 中通过 DeepSeek 使用工具" /></td>
+  </tr>
+</table>
+
 ## 下载
 
 从 [Releases](https://github.com/SwiftSteed/Shuttle-Release/releases) 页面获取最新版本。

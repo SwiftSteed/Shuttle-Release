@@ -18,6 +18,13 @@ Codex speaks the OpenAI Responses API. DeepSeek speaks Chat Completions. Shuttle
 
 Set your API key, click Start, and Codex works with DeepSeek.
 
+<table>
+  <tr>
+    <td><img src="screenshot-chat.png" alt="Chat in Codex via DeepSeek" /></td>
+    <td><img src="screenshot-tools.png" alt="Tool calls in Codex via DeepSeek" /></td>
+  </tr>
+</table>
+
 ## Download
 
 Get the latest version from the [Releases](https://github.com/SwiftSteed/Shuttle-Release/releases) page.
